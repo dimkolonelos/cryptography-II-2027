@@ -1,0 +1,55 @@
+## macOS
+.DS_Store
+**/.DS_Store
+
+## Microsoft Office lock/temp files (e.g. Slides/~$chapter01.pptx)
+~$*
+*.tmp
+
+## Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+*.bak
+
+## LaTeX auxiliary files
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.dvi
+*.xdv
+*-converted-to.*
+*.bbl
+*.bcf
+*.blg
+*-blx.aux
+*-blx.bib
+*.run.xml
+*.fdb_latexmk
+*.synctex
+*.synctex.gz
+*.synctex(busy)
+*.synctex.gz(busy)
+*.pdfsync
+
+# beamer
+*.nav
+*.pre
+*.snm
+*.vrb
+
+# minted
+_minted*
+*.pyg
+
+# Python (for any exercise code)
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
