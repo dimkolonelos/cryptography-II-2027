@@ -33,7 +33,9 @@ click [here](classes.md)
 
 ## Passing rules:
 
-**grade:** the higher of (a) 50% mid-term + 50% final exam, or (b) the final exam alone, plus a bonus of up to 10% for active participation.
+**grade:** the higher of 
+- (a) 50% mid-term + 50% final exam + a bonus of up to 10% for active participation
+- (b) the final exam alone + a bonus of up to 10% for active participation.
 
 ## Exam
 
