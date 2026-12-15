@@ -15,6 +15,7 @@ The course will revolve around the major breakthroughs of modern cryptography:
 - Secure multi-party computation
 - Fully homomorphic encryption
 - Indistinguishability obfuscation and witness encryption
+
 Not long ago, many of these ideas were at the center of extensive debate over whether they were even possible. Today they are at the core of the field and several are already used in practice.
 
 Depending on the class's interests, we will then take a closer look at one or more recent advances in the field.
